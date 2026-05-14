@@ -1,0 +1,54 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+
+# Go
+vendor/
+.idea/
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Node
+node_modules/
+dist/
+build/
+.yarn/
+.cache/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.settings/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Config (secrets)
+config/local.yml
+secrets/
+
+# Uploads
+uploads/
+files/
+
+# Logs
+logs/
+*.log
